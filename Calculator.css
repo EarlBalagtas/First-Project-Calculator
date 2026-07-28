@@ -1,0 +1,122 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #1c1c1e;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+.calculator {
+    background-color: #2a2a2a;
+    border-radius: 25px;
+    padding: 10px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    width: 325px;
+}
+
+#display {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    border-radius: 25px;
+    border: 1px;
+    padding: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
+    width: 325px;
+    box-shadow:       
+      inset 0 3px 6px rgba(0,0,0,0.5),
+      inset 0 -1px 0 rgba(255,255,255,0.04),
+      0 1px 0 rgba(255,255,255,0.03);
+    box-sizing: border-box;
+}
+
+#expression {
+    color: lightgray;
+    font-size: 1rem;
+    height:20px;
+    padding-top: 10px;
+    overflow-wrap: break-word;
+}
+#result {
+    color: white;
+    font-size: 3rem;
+    font-weight: 500;
+    overflow-wrap: break-word;
+
+    width: 100%;
+    max-width: 300px;
+    white-space: nowrap;
+    overflow: hidden;
+    direction: ltr;
+    text-align: right;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 10px;
+}
+
+button {
+    font-family: 'Segoe UI', Poppins;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 13px;
+    background-color: #2a2a2a;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.6s ease;
+
+    box-shadow: 0 4px 8px rgba(0,0,0,0.35), 0 1px 0 rgba(255,255,255,0.04) inset;
+    transition: filter 0.1s ease, transform 0.05s ease, box-shadow 0.1s ease;
+    
+    padding: 18px ;
+    color: #e5e5ea
+}
+button:active {
+    transform: scale(0.96);
+    filter: brightness(1.15);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.35);
+}
+.number-btn:hover {
+    background-color: #424040;
+    border: none;
+}
+.number-btn:active {
+    background-color: #5a5858;
+    border: none;
+}
+.action-btn {
+    background-color: #424040;
+    color: white;
+    border: none;
+}
+.action-btn:hover {
+    background-color: #5a5858;
+    border: none;
+}
+.action-btn:active {
+    background-color: #6e6c6c;
+    border: none;
+}
+.operator-btn {
+    background: linear-gradient(180deg, #3aa0ff 0%, #0a5fe0 100%);
+    font-weight: 700;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 10px rgba(10, 95, 224, 0.45), 0 1px 0 rgba(255,255,255,0.15) inset;
+}
+.operator-btn:hover {
+    background: linear-gradient(to right, #0062ff, #0095ff);
+    border: none;
+}
+.operator-btn:active {
+    background: #ffffff;
+    color: #0a5fe0;
+}
+
+
